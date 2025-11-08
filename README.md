@@ -1,3 +1,9 @@
+# 🚧 Work in Progress
+
+> **Note:** This is a personal fork/work-in-progress version of the gpt-oss repository. Features may be incomplete, experimental, or under active development. Use at your own discretion.
+
+---
+
 <img alt="gpt-oss-120" src="./docs/gpt-oss.svg">
 <p align="center">
   <a href="https://gpt-oss.com"><strong>Try gpt-oss</strong></a> ·

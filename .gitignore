@@ -1,7 +1,54 @@
-build
-_skbuild
-tmp*
-__pycache__
-*.egg*
-node_modules/
+# Build artifacts
+build/
+_build/
+_skbuild/
+dist/
+*.egg-info/
+*.egg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Logs
 *.log
+logs/
+tmp*
+
+# Node modules
+node_modules/
+
+# Model weights and data (if large)
+# Uncomment if you don't want to track model files
+# *.bin
+# *.safetensors
+# gpt-oss-*/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+*.whl

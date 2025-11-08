@@ -29,6 +29,8 @@ class TokenGenerator:
         last_token_id = []
         while self.engine.has_unfinished_requests():
             step_outputs = self.engine.step()
+            if not step_outputs:  # Handle empty step outputs
+                continue
             output = step_outputs[0].outputs[0]
             token_ids = output.token_ids
             logprobs_list = output.logprobs if hasattr(output, "logprobs") else None
